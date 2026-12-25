@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ponchy
 
-<!--
-**ponchy123/ponchy123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python backend & data pipeline engineer based in Shanghai (UTC+8). Building backend services, automation pipelines, and AI agent workflows.
 
-Here are some ideas to get you started:
+## Focus Areas
+- **Backend & Data Pipelines**: FastAPI, Django, Flask, Kafka, MQTT, OpenCV
+- **AI & Agent Workflows**: Agent workflow automation, MCP tooling, evaluation & testing
+- **Web & Tooling**: TypeScript, JavaScript, Vue 3, Docker, GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Practical agent workflow automation and MCP tool integrations
+- Backend API reliability, testing, and lightweight data engineering tools
+
+
+
+
+
+
+
+
+
